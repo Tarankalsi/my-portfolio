@@ -39,9 +39,9 @@ export default function Home() {
   const developerData = {
     name: "Taranjit Singh",
     role: "Full-Stack Developer",
-    programming_languages: ["JavaScript", "TypeScript"],
+    programming_languages: ["JavaScript", "TypeScript", "Java"],
     frameworks: ["React", "Next.js", "Node.js", "Express", "Tailwind CSS"],
-    databases: ["PostgreSQL", "MongoDB"],
+    databases: ["PostgreSQL", "MySQL", "MongoDB"],
     ORMs : ["Prisma", "Mongoose"],
     cloud_services: ["AWS", "Hetzner", "Vercel"],
     tools: ["Git", "Docker", "Github", "Cursor", "VS Code" , "Postman"],

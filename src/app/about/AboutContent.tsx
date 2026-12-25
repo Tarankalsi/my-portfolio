@@ -6,10 +6,10 @@ import Link from 'next/link';
 
 export default function AboutContent() {
     const skills = [
-        { category: 'Programming Languages', items: ['JavaScript', 'TypeScript'], color: 'from-blue-500 to-cyan-500' },
+        { category: 'Programming Languages', items: ['JavaScript', 'TypeScript', 'Java'], color: 'from-blue-500 to-cyan-500' },
         { category: 'Frontend', items: ["HTML", "CSS", "React", "Next.js", "Tailwind CSS", "Mantine UI"], color: 'from-purple-500 to-pink-500' },
         { category: 'Backend', items: ['Node.js', 'Express', 'REST APIs'], color: 'from-cyan-500 to-blue-500' },
-        { category: 'Database', items: ['PostgreSQL', 'Prisma', 'MongoDB', 'Mongoose'], color: 'from-pink-500 to-purple-500' },
+        { category: 'Database', items: ['PostgreSQL', 'MySQL', 'Prisma', 'MongoDB', 'Mongoose'], color: 'from-pink-500 to-purple-500' },
         { category: 'Cloud Services', items: ['AWS', 'Hetzner', 'Vercel'], color: 'from-blue-500 to-cyan-500' },
         { category: 'Tools', items: ['VS Code', 'Docker', "Cursor", 'Nginx', 'Git', "Postman"], color: 'from-blue-500 to-cyan-500' },
     ];
@@ -18,7 +18,7 @@ export default function AboutContent() {
         {
             title: 'Full-Stack Developer',
             company: 'AnginatInnovations Pvt Ltd',
-            period: 'June 2025 - Jan 2026',
+            period: 'June 2025 - Feb 2026',
             promotion: 'Promoted to Full Time',
             type: 'Hybrid',
             description: 'Build and manage Event Dashboard and Educational SaaS Platform',
